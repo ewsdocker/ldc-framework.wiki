@@ -5,11 +5,16 @@ ____
 
 The _LDC Framework_ requires that all _LDC Project_ Dockerfiles provide the following build arguments, mapped to the indicated environment variables,  in order to properly control start-up scripts, to create <i>LDC Library</i> scripts, and for application templates to work properly.  
   
-  A sample Dockerfile is available at the following location in the ldc-library
+  A sample Dockerfile can be copied from
   
-    /usr/local/share/lms/Dockerfile.framework  
+    /usrlocal/share/lms/Dockerfile.framework  
+  
+  in the LDC Framework after installation, or after
+  
+    pull ewsdocker/ldc-framework:sample-dockerfile
 
 ____  
+<a name="buildvars"></a><b><i>docker build</i> variables</b>  
 <ul>
 <table border=0>
   <thead>
@@ -164,8 +169,9 @@ ____
   
 </ul>  
 <hr>  
-  
-  These environment values are set internally during the <i>Docker build</i>.  They can be modified in the <i>Docker run</i>/<i>Docker create</i> (container build) command script.  
+<a name="runvars"></a><b><i>Run-time</i> variables</b>  
+
+  These environment values are created during the <i>docker build</i>.  They can be modified in the <i>docker run</i> and <i>docker create</i> (container build) command script.  
 
 <ul>  
 <table border=0>
