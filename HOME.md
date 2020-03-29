@@ -6,16 +6,17 @@ __ldc-framework: The LDC (Linux Docker Containers) Framework project.__
 
 The primary goal of the __LDC (Linux Docker Containers) Framework__ project is
 to streamline __Docker__ container development by providing:  
+
 <ul>
 
- <li>a pre-defined container structure which lends itself to replication within each created container, including those used as a base for a new container;</li>
+ <li>a container structure which lends itself to replication within each created container, including those used as a base for a new container;</li>
 
- <li>a pre-defined directory structure allowing for utility libraries and scripts, a standard <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of daemons as well as applications;</li>
+ <li>a directory structure allowing for utility libraries and scripts, a standard <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
  
- <li><b>ckaptain</b> pop-up dialog boxes, based on <i>Kaptain</i>, to provide 
+ <li><b>ckaptain</b> pop-up dialog boxes, based on <b>Kaptain</b>, to provide 
   <ul>
 
-   <li>form-based user interfaces for scripts and non-gui applications,</li>
+   <li>form-based user interfaces for scripts and console-based applications,</li>
 
    <li>easily defined, form-based input of options for console-based applications;</li>
    </ul>
