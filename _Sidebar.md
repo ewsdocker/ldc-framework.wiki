@@ -1,27 +1,37 @@
 __[LDC Framework](https://github.com/ewsdocker/ldc-framework/wiki)__  
-[Docker Image](https://hub.docker.com/r/ewsdocker/ldc-framework)  
-[GitHub Source](https://github.com/ewsdocker/ldc-framework)  
+____  
+
+__[Foundation](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Foundation)__  
 
 ____  
-__[LDC Frames](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Frames)__  
+[Core Foundation](https://github.com/ewsdocker/ldc-core/wiki)  
 
-[ldc-core](https://github.com/ewsdocker/ldc-core/wiki)  
-[ldc-dialog](https://github.com/ewsdocker/ldc-dialog/wiki)  
-[ldc-lang](https://github.com/ewsdocker/ldc-lang/wiki)  
-[ldc-library](https://github.com/ewsdocker/ldc-library/wiki)  
+__[Base Framework](https://github.com/ewsdocker/ldc-base/wiki)__  
+[dbase](https://github.com/ewsdocker/ldc-base/wiki/Base)  
+[dgui](https://github.com/ewsdocker/ldc-base/wiki/Gui)  
 
-____  
-__[LDC Applications](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Applications)__  
-
-[ldc-browser](https://github.com/ewsdocker/ldc-browser/wiki)  
-[ldc-cli-apps](https://github.com/ewsdocker/ldc-cli-apps/wiki)  
-[ldc-desktop](https://github.com/ewsdocker/ldc-desktop/wiki)  
-[ldc-eclipse](https://github.com/ewsdocker/ldc-eclipse/wiki)  
-[ldc-games](https://github.com/ewsdocker/ldc-games/wiki)  
-[ldc-libre](https://github.com/ewsdocker/ldc-libre/wiki)  
-[ldc-manage](https://github.com/ewsdocker/ldc-manage/wiki)  
-[ldc-wine](https://github.com/ewsdocker/ldc-wine/wiki)  
+[Framework Library](https://github.com/ewsdocker/ldc-library/wiki)  
 
 ____  
+__[Development](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Development)__  
+[Dialog](https://github.com/ewsdocker/ldc-dialog/wiki)  
+[Lang](https://github.com/ewsdocker/ldc-lang/wiki)  
+[LangDev](https://github.com/ewsdocker/ldc-langdev/wiki)  
+
+____  
+__[Applications](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Applications)__  
+[Browsers](https://github.com/ewsdocker/ldc-browser/wiki)  
+[Cli-Apps](https://github.com/ewsdocker/ldc-cli-apps/wiki)  
+[Desktop](https://github.com/ewsdocker/ldc-desktop/wiki)  
+[Eclipse](https://github.com/ewsdocker/ldc-eclipse/wiki)  
+[Gui Games](https://github.com/ewsdocker/ldc-games/wiki)  
+[LibreOffice](https://github.com/ewsdocker/ldc-libre/wiki)  
+[Wine](https://github.com/ewsdocker/ldc-wine/wiki)  
+____  
+__[Management](https://github.com/ewsdocker/ldc-framework/wiki/LDC-Management)__  
+[Manager](https://github.com/ewsdocker/ldc-manage/wiki)  
+
 ____  
 [License](https://github.com/ewsdocker/ldc-framework/wiki/License)  
+
+Last edited: 2019-12-12.
