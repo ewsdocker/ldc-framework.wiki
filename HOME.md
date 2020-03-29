@@ -11,16 +11,26 @@ to streamline __Docker__ container development by providing:
 
  <li>a container structure which lends itself to replication within each created container, including those used as a base for a new container;</li>
 
- <li>a directory structure allowing for utility libraries and scripts, a standard <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
+ <li>a directory structure allowing for utility libraries and scripts, a standard, expandable <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
  
- <li><b>ckaptain</b> pop-up dialog boxes, based on <b>Kaptain</b>, to provide 
+ <li><b>CKaptain</b> pop-up dialog boxes, based on <a href="http://kaptain.sourceforge.net/">Kaptain</a>, to provide 
   <ul>
 
    <li>form-based user interfaces for scripts and console-based applications,</li>
 
    <li>easily defined, form-based input of options for console-based applications;</li>
    </ul>
+  </li>
 
+ <li>framework stacks for 
+  <ul>
+   <li>single development languages (for example: <i>C</i>, <i>C++</i>, <i>Perl</i>, <i>PHP</i>, <i>Java</i>);</li>
+   <li>multiple development languages, (for example: <i>C++</i>, <i>GTK</i> and <i>Java</i>); and</li>
+   <li>individually tailored, multi-layered stacks for applications (for example: <i>LibreOffice</i>, <i>Firefox</i> and <i>Eclipse</i>);</li>
+  </ul>
+ </li>
+
+ <li>;</li>
 
 </ul>
 
