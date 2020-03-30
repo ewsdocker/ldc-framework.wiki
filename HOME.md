@@ -4,6 +4,8 @@ ____
 __ldc-framework: The LDC (Linux Docker Containers) Framework project.__  
 
 
+#### Overview
+
 The primary goal of the __LDC (Linux Docker Containers) Framework__ project is
 to streamline __Docker__ container development by providing:  
 
@@ -34,361 +36,393 @@ to streamline __Docker__ container development by providing:
 
 </ul>
 
+____   
+#### Framework  
 
+<table>
+ <tr>
+  <td width=10px>&nbsp;</td>
+  <td width=150px>&nbsp;</td>
+  <td>&nbsp;</td>
+ </tr>
 
+ <tr>
+  <td colspan=3><b>ldc-core</b></td>
+ </tr>
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Core</b> project is the foundational member of the <i>LDC Framework</i>, providing the core frame required to construct applications and frames.
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/core/dcore.html">dcore</a>&nbsp;</td>
+  <td>&nbsp;This base frame provides a minimal console-based operating system.&nbsp;</td>
+ </tr>
 
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
 
-____  
-### Overview  
+ <tr>
+  <td colspan=3><b>ldc-library</b></td>
+ </tr>
 
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Library</b> project provides the scripts, special purpose maintenance libraries and applications, and the <i>Docker</i>-host interface structure of the <b>LDC Stack</b> project, for a standard look and feel across all <i>stack frames</i> and derivative projects.
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
 
-<b>core</b>
-<ul>
- The <b>LDC Core</b> project is the foundational member of <a href="https:// github.com/ewsdocker/ldc-framework.wiki">LDC Framework</a>, providing the core frame required to construct additional frame's and applications.
-<br><br>
- The <b>core</b> project provides the following sub-project(s):
- <dl>
-  <dt><u>ldc-core:dcore</u></dt>
-  <dd>
-   <br>As the first frame in the framework, <b>ldc-core:dcore</b> provides the
-   latest <i>Docker</i> operating system container, a system supervisor, system
-   services, and frequently needed, console-based applications to form an extensible
-   <i>LDC Frame</i>.
-  </dd>
- </dl>
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ldc-library/dlibrary.html">dlibrary</a>&nbsp;</td>
+  <td>&nbsp;Provides the structure and support libraries for the framework.&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+ <tr>
+  <td colspan=3><b>ldc-base</b></td>
+ </tr>
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Base</b> project is the foundational member of the framework, providing the base frames required to construct application and frames.
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dbase.html">dbase</a>&nbsp;</td>
+  <td>Expands the console-based applications and incorporates the LDC library utility scripts and structures.&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dperl.html">dperl</a>&nbsp;</td>
+  <td>Adds <b>Perl</b> support, utility scripts and applications.&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-surface.html">dx11-surface</a>&nbsp;</td>
+  <td>Adds audio and basic multimedia functionality for console-based (mult-user) and gui-based (single user) levels of the framework.&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-base.html">dx11-base</a>&nbsp;</td>
+  <td>Provides robust multimedia functionality, including a <i>Wayland</i> drawing surface, <i>Mesa</i> (OpenGL) and <i>X11</i> server/client library extensions for gui-based applications.&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-dev.html">dx11-dev</a>&nbsp;</td>
+  <td>Provides libraries for development of gui-based applications.&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+ <tr>
+  <td colspan=3><b>ldc-stack</b></td>
+ </tr>
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Stack</b> project is the foundational member of the framework, providing the base frames required to construct application and frames.
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dcc.html">dcc</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dx11-base</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dcc-x11.html">dcc-x11</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dx11-surface</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk2.html">dgtk2</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dx11-base</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk2-x11.html">dgtk2-x11</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk3.html">dgtk3</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dx11-base</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk3-x11.html">dgtk3-x11</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/djre8-x11.html">djre8-x11</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dqt4.html">dqt4</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dqt4-x11.html">dqt4-x11</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+  <tr>
+  <td colspan=3><b>ldc-stack-dev</b></td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Stack-dev</b> project is .
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-dev/dcc-dev.html">dcc-dev</a>&nbsp;</td>
+  <td>Extends ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-dev/dgtk3-dev.html">dgtk3-dev</a>&nbsp;</td>
+  <td>Extends ...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-dev/dqt4-dev.html">dqt4-dev</a>&nbsp;</td>
+  <td>Extends ...&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+  <tr>
+  <td colspan=3><b>ldc-stack-apps</b></td>
+ </tr>
+
+  <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Stack-appsv</b> project is .
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dcpp-jdk13.html">dcpp-jdk13</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dcpp-jdk13.html">dcpp-jdk13</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dfortran-gtk2.html">dfortran-gtk2</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack-apps:djre8-gtk2</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dfortran-jdk13.html">dfortran-jdk13</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk8-gtk2.html">djdk8-gtk2</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:dgtk2</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk13-gtk3.html">djdk13-gtk3</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:dgtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk13dev-gtk3.html">djdk13dev-gtk3</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack-dev:dgtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djs13-jdk13.html">djs13-jdk13</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:dgtk2</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djre8-gtk2.html">djre8-gtk2</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dphp5.6-jdk13.html">dphp5.6-jdk13</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dqt4-jdk13dev.html">dqt4-jdk13dev</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:djdk13dev-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+  <tr>
+  <td colspan=3><b>ldc-dialogdialog</b></td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC Dialog</b> project is .
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/dialog.html">dialog</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dbase</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/kaptain.html">kaptain</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:dqt4-x11</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/whiptail.html">whiptail</a>&nbsp;</td>
+  <td>Extends the <b>ldc-base:dbase</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/zenity.html">zenity</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:dgtk3-x11</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+  <tr>
+  <td colspan=3><b>ck-library</b></td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC CK-Library</b> project is .
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ck-library/ck-library.html">ck-library</a>&nbsp;</td>
+  <td>Extends the <b>ldc-ck-library:dqt4-x11</b> to provide...&nbsp;</td>
+ </tr>
+
+ <tr>
+  <td>&nbsp;</td><td colspan=2><hr></td>
+ </tr>
+
+  <tr>
+  <td colspan=3><b>ckaptain</b></td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td colspan=2>
+   The <b>LDC CKaptain</b> project is .
+  </td>
+ </tr>
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ckaptain/ckaptain.html">ckaptain</a>&nbsp;</td>
+  <td>Extends the <b>ldc-dialog:kaptain</b> to provide...&nbsp;</td>
+ </tr>
+
+</table>
+
 </ul>
 
 <hr>
 
-<b>library</b>
-<ul>
-The <b>LDC Library</b> project provides the structure and support libraries for the framework.
- <br><br>
- The <b>library</b> project provides the following sub-project(s):
- <dl>
-  <dt><u>ldc-library:dlibrary</u></dt>
-  <dd>
-<br>The <b>LDC Library</b> project extends <b>ldc-core:dcore</b> to provide utility libraries and scripts, a standard <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of daemons as well as applications.
-  </dd>
- </dl>
-</ul>
-
-<hr>
-
-<b>base</b>
-<ul>
-The <b>LDC Base</b> project provides the base <i>frame</i>s required to construct <i>LDC Application</i>s and <i>Frame</i>s.
- <br><br>
- The <b>library</b> project provides the following sub-project(s):
- <dl>
-  <dt><u>ldc-base:dbase</u></dt>
-  <dd>
-   <br><b>ldc-base:dbase</b> extends the <b>ldc-core:dcore</b> frame by incorporating 
-   the library utility scripts and structures forming the second, or "base", block 
-   of the <i>LDC Framework</i> foundation.
-   <br><br>
-   This frame adds the necessary operating system foundations to provide basic support
-   for higher levels of the framework.
-  </dd>
- </dl>
- 
- <dl>
-  <dt><u>ldc-base:dperl</u></dt>
-  <dd>
-   <br><b>ldc-base:dperl</b> extends the <b>ldc-base:dbase</b> by adding <b>Perl</b>
-   support, utility scripts and applications to provide enhanced support for 
-   console-based (mult-user) and gui-based (single user) levels of the framework.
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-base:dx11-base</u></dt>
-  <dd>
-   <br><b>ldc-base:dx11-base</b> extends the <b>ldc-base:dperl</b> to provide audio
-   and some multimedia functionality for console-based (mult-user) and gui-based
-   (single user) levels of the framework.
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-base:dx11-surface</u></dt>
-  <dd>
-   <br><b>ldc-base:dx11-surface</b> extends the <b>ldc-base:dx11-base</b> to provide
-   robust multimedia functionality, including a <i>Wayland</i> drawing surface, 
-   <i>Mesa</i> (OpenGL) and <i>X11</i> server/client library extensions for 
-   gui-based applications.
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-base:dx11-dev</u></dt>
-  <dd>
-   <br><b>ldc-base:dx11-dev</b> extends the <b>ldc-base:dx11-surface</b> to provide
-   libraries for development of gui-based applications.
-  </dd>
- </dl>
-</ul>
-
-<hr>
-
-<b>stack</b>
-<ul>
-The <b>LDC Stack</b> project provides 
- <br><br>
- The <b>stack</b> project provides the following sub-project(s):
- <dl>
-  <dt><u>ldc-stack:dcc</u></dt>
-  <dd>
-   <br><b>ldc-stack:dcc</b> extends the <b>ldc-base:dx11-base</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dcc-x11</u></dt>
-  <dd>
-   <br><b>ldc-stack:dcc-x11</b> extends the <b>ldc-base:dx11-surface</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dgtk2</u></dt>
-  <dd>
-   <br><b>ldc-stack:dgtk2</b> extends the <b>ldc-base:dx11-base</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dgtk2-x11</u></dt>
-  <dd>
-   <br><b>ldc-stack:dgtk2-x11</b> extends the <b>ldc-base:dcc-x11</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dgtk3</u></dt>
-  <dd>
-   <br><b>ldc-stack:dgtk3</b> extends the <b>ldc-base:dx11-base</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dgtk3-x11</u></dt>
-  <dd>
-   <br><b>ldc-stack:dgtk3-x11</b> extends the <b>ldc-base:dcc-x11</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:djre8-x11</u></dt>
-  <dd>
-   <br><b>ldc-stack:djre8-x11</b> extends the <b>ldc-base:dx11-surface</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dqt4</u></dt>
-  <dd>
-   <br><b>ldc-stack:dqt4</b> extends the <b>ldc-base:dcc-x11</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack:dqt4-x11</u></dt>
-  <dd>
-   <br><b>ldc-stack:dqt4-x11</b> extends the <b>ldc-base:dx11-surface</b> to provide
-  </dd>
- </dl>
-</ul>
-
-<hr>
-
-<b><u>stack-dev</u></b>
-<ul>
-The <b>LDC Stack-Dev</b> project provides 
- <br><br>
- The <b>stack-dev</b> project provides the following sub-project(s):
-
- <dl>
-  <dt><u>ldc-stack-dev:dcc-dev</u></dt>
-  <dd>
-   <br><b>ldc-stack-dev:dcc-dev</b> extends the <b>ldc-base:dx11-dev</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-dev:dgtk3-dev</u></dt>
-  <dd>
-   <br><b>ldc-stack-dev:dgtk3-dev</b> extends the <b>ldc-stack-dev:dcc-dev</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-dev:dqt4-dev</u></dt>
-  <dd>
-   <br><b>ldc-stack-dev:dqt4-dev</b> extends the <b>ldc-stack-dev:dcc-dev</b> to provide
-  </dd>
- </dl>
-
-</ul>
-
-<hr>
-
-<b>stack-apps</b>
-<ul>
-The <b>LDC Stack-Apps</b> project provides 
- <br><br>
- The <b>stack-apps</b> project provides the following sub-project(s):
-
- <dl>
-  <dt><u>ldc-stack-apps:dcpp-jdk13</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:dcpp-jdk13</b> extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:dfortran-gtk2</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:dfortran-gtk2</b> extends the <b>ldc-stack-apps:djre8-gtk2</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:dfortran-jdk13</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:dfortran-jdk13</b> extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:djdk8-gtk2</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:djdk8-gtk2</b> extends the <b>ldc-stack:dgtk2</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:djdk13-gtk3</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:djdk13-gtk3</b> extends the <b>ldc-stack:dgtk3</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:djdk13dev-gtk3</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:djdk13dev-gtk3</b> extends the <b>ldc-stack-dev:dgtk3-dev</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:djre8-gtk2</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:djre8-gtk2</b> extends the <b>ldc-stack:dgtk2</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:djs13-jdk13</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:djs13-jdk13</b> extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:dphp5.6-jdk13</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:dphp5.6-jdk13</b> extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-stack-apps:dqt4-jdk13dev</u></dt>
-  <dd>
-   <br><b>ldc-stack-apps:dqt4-jdk13dev</b> extends the <b>ldc-stack-apps:djdk13dev-gtk3</b> to provide
-  </dd>
- </dl>
-
-</ul>
-
-<hr>
-
-<b>dialog</b>
-<ul>
-The <b>LDC Dialog</b> project provides 
- <br><br>
- The <b>dialog</b> project provides the following sub-project(s):
-
- <dl>
-  <dt><u>ldc-dialog:dialog</u></dt>
-  <dd>
-   <br><b>ldc-dialog:dialog</b> extends <b>ldc-base:dbase</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-dialog:kaptain</u></dt>
-  <dd>
-   <br><b>ldc-dialog:kaptain</b> extends <b>ldc-stack:dqt4-x11</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-dialog:whiptail</u></dt>
-  <dd>
-   <br><b>ldc-dialog:whiptail</b> extends <b>ldc-base:dbase</b> to provide
-  </dd>
- </dl>
-
- <dl>
-  <dt><u>ldc-dialog:zenity</u></dt>
-  <dd>
-   <br><b>ldc-dialog:zenity</b> extends <b>ldc-stack:dgtk3-x11</b> to provide
-  </dd>
- </dl>
-
-</ul>
-
-</ul>
-
-<hr>
-
-<b>ck-library</b>
-<ul>
-The <b>LDC CK-Library</b> project provides 
- <br><br>
- The <b>ck-library</b> project provides the following sub-project(s):
-
- <dl>
-  <dt><u>ldc-ck-library:ck-library</u></dt>
-  <dd>
-   <br><b>ldc-ck-library:ck-library</b> extends <b>ldc-ck-library:dqt4-x11</b> to provide
-  </dd>
- </dl>
-
-</ul>
-
-<hr>
-
-<b>ckaptain</b>
-<ul>
-The <b>LDC CKaptain</b> project provides 
- <br><br>
- The <b>ckaptain</b> project provides the following sub-project(s):
-
- <dl>
-  <dt><u>ldc-ckaptain:ckaptain</u></dt>
-  <dd>
-   <br><b>ldc-ckaptain:ckaptain</b> extends <b>ldc-dialog:kaptain</b> to provide
-  </dd>
- </dl>
-
-</ul>
-
-</ul>
-
-____  
-__version 0.1.0-b1__  
+<b>version 0.1.0-b1</b>  
 
 <ul>  
 features consolidation of the framework projects under a single framework project.  
