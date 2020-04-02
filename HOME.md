@@ -1,44 +1,51 @@
 
-__Preliminary Documentation__ - 2020-03-28.
-____  
-__ldc-framework: The LDC (Linux Docker Containers) Framework project.__  
+<b>Preliminary Documentation</b> - 2020-03-30.
+<hr>
+<b><u>ldc-framework: The LDC (Linux Docker Containers) Framework project.</u></b>
+<br>
+<br>
+<b><u>Overview</u></b>
 
-
-#### Overview
-
-The primary goal of the __LDC (Linux Docker Containers) Framework__ project is
-to streamline __Docker__ container development by providing:  
+The primary goal of the <b>LDC (Linux Docker Containers) Framework</b> project is
+to streamline <i>Docker</i> container development by providing:  
 
 <ul>
 
  <li>a container structure which lends itself to replication within each created container, including those used as a base for a new container;</li>
-
+<br>
  <li>a directory structure allowing for utility libraries and scripts, a standard, expandable <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
- 
+ <br>
+ <li><a href="http://kaptain.sourceforge.net/">Kaptain</a>, <b>Dialog</b>, <b>Zenity</b> and <b>Whiptail</b> to provide simple dialog boxes;</li>
+<br>
  <li><b>CKaptain</b> pop-up dialog boxes, based on <a href="http://kaptain.sourceforge.net/">Kaptain</a>, to provide 
+
   <ul>
-
+ <br>
    <li>form-based user interfaces for scripts and console-based applications,</li>
-
+   <br>
    <li>easily defined, form-based input of options for console-based applications;</li>
-   </ul>
-  </li>
+  </ul>
 
+ </li>
+<br>
  <li>framework stacks for 
   <ul>
+ <br>
    <li>single development languages (for example: <i>C</i>, <i>C++</i>, <i>Perl</i>, <i>PHP</i>, <i>Java</i>);</li>
-   <li>multiple development languages, (for example: <i>C++</i>, <i>GTK</i> and <i>Java</i>); and</li>
-   <li>individually tailored, multi-layered stacks for applications (for example: <i>LibreOffice</i>, <i>Firefox</i> and <i>Eclipse</i>);</li>
+   <br>
+   <li>multiple development languages, (for example: <i>C++</i>, <i>GTK</i>, <i>Java</i>); and</li>
+   <br>
+   <li>individually tailored, multi-layered stacks for applications (for example: <i>LibreOffice</i>, <i>Firefox</i>, <i>Eclipse</i>).</li>
   </ul>
  </li>
 
- <li>;</li>
-
 </ul>
 
-____   
-#### Framework  
+<b><u>Framework</u></b>  
 
+The LDC Framework is constructed using multiple levels of <i>construction blocks</i>, or frames:
+
+<ul>
 <table>
  <tr>
   <td width=10px>&nbsp;</td>
@@ -46,13 +53,18 @@ ____
   <td>&nbsp;</td>
  </tr>
 
+
  <tr>
-  <td colspan=3><b>ldc-core</b></td>
+  <td colspan=3><b><u>ldc-core</u></b></td>
+ </tr>
+
+ <tr>
+  <td colspan=3>&nbsp;</td>
  </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Core</b> project is the foundational member of the <i>LDC Framework</i>, providing the core frame required to construct applications and frames.
+   The <b>LDC Core</b> project is the foundational member of the LDC framework, providing the core frame required to construct applications and frames.
   </td>
  </tr>
  <tr>
@@ -63,19 +75,23 @@ ____
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/core/dcore.html">dcore</a>&nbsp;</td>
   <td>&nbsp;This base frame provides a minimal console-based operating system.&nbsp;</td>
  </tr>
-
+ 
  <tr>
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
+
  <tr>
-  <td colspan=3><b>ldc-library</b></td>
+  <td colspan=3><b><u>ldc-library</u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Library</b> project provides the scripts, special purpose maintenance libraries and applications, and the <i>Docker</i>-host interface structure of the <b>LDC Stack</b> project, for a standard look and feel across all <i>stack frames</i> and derivative projects.
+   The <b>LDC Library</b> project provides the scripts, special purpose maintenance libraries and applications, and the <i>Docker</i>-host interface structure, for a standard look and feel across all stack frames and derivative projects.
   </td>
  </tr>
  <tr>
@@ -92,13 +108,18 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
+
  <tr>
-  <td colspan=3><b>ldc-base</b></td>
+  <td colspan=3><b><u>ldc-base</u></b></td>
+ </tr>
+
+ <tr>
+  <td colspan=3>&nbsp;</td>
  </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Base</b> project is the foundational member of the framework, providing the base frames required to construct application and frames.
+   The <b>LDC Base</b> project is the second layer in the framework, providing the base frames required to construct application and frames.
   </td>
  </tr>
  <tr>
@@ -139,13 +160,18 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
+
  <tr>
-  <td colspan=3><b>ldc-stack</b></td>
+  <td colspan=3><b><u>ldc-stack</u></b></td>
+ </tr>
+
+ <tr>
+  <td colspan=3>&nbsp;</td>
  </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Stack</b> project is the foundational member of the framework, providing the base frames required to construct application and frames.
+   The <b>LDC Stack</b> project provides additional pre-defined frames required to construct application and frames.
   </td>
  </tr>
  <tr>
@@ -164,6 +190,10 @@ ____
   <td>Extends the <b>ldc-base:dx11-surface</b> to provide ...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk2.html">dgtk2</a>&nbsp;</td>
@@ -176,6 +206,10 @@ ____
   <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk3.html">dgtk3</a>&nbsp;</td>
@@ -188,12 +222,20 @@ ____
   <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/djre8-x11.html">djre8-x11</a>&nbsp;</td>
   <td>Extends the <b>ldc-base:dcc-x11</b> to provide ...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dqt4.html">dqt4</a>&nbsp;</td>
@@ -210,10 +252,14 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
-  <tr>
-  <td colspan=3><b>ldc-stack-dev</b></td>
+
+ <tr>
+  <td colspan=3><b><u>ldc-stack-dev</u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
@@ -246,14 +292,18 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
-  <tr>
-  <td colspan=3><b>ldc-stack-apps</b></td>
+
+ <tr>
+  <td colspan=3><b><u>ldc-stack-apps</u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
   <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Stack-appsv</b> project is .
+   The <b>LDC Stack-apps</b> project is .
   </td>
  </tr>
  <tr>
@@ -272,6 +322,10 @@ ____
   <td>Extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dfortran-gtk2.html">dfortran-gtk2</a>&nbsp;</td>
@@ -284,12 +338,26 @@ ____
   <td>Extends the <b>ldc-stack-apps:djdk13-gtk3</b> to provide...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
+ <tr valign="top">
+  <td>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djre8-gtk2.html">djre8-gtk2</a>&nbsp;</td>
+  <td>Extends the <b>ldc-stack:djdk13-gtk3</b> to provide...&nbsp;</td>
+ </tr>
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk8-gtk2.html">djdk8-gtk2</a>&nbsp;</td>
   <td>Extends the <b>ldc-stack:dgtk2</b> to provide...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk13-gtk3.html">djdk13-gtk3</a>&nbsp;</td>
@@ -302,24 +370,30 @@ ____
   <td>Extends the <b>ldc-stack-dev:dgtk3</b> to provide...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djs13-jdk13.html">djs13-jdk13</a>&nbsp;</td>
   <td>Extends the <b>ldc-stack:dgtk2</b> to provide...&nbsp;</td>
  </tr>
 
- <tr valign="top">
-  <td>&nbsp;</td>
-  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djre8-gtk2.html">djre8-gtk2</a>&nbsp;</td>
-  <td>Extends the <b>ldc-stack:djdk13-gtk3</b> to provide...&nbsp;</td>
+ <tr>
+  <td colspan=3>&nbsp;</td>
  </tr>
-
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dphp5.6-jdk13.html">dphp5.6-jdk13</a>&nbsp;</td>
   <td>Extends the <b>ldc-stack:djdk13-gtk3</b> to provide...&nbsp;</td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
+ 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dqt4-jdk13dev.html">dqt4-jdk13dev</a>&nbsp;</td>
@@ -330,14 +404,18 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
-  <tr>
-  <td colspan=3><b>ldc-dialogdialog</b></td>
+
+ <tr>
+  <td colspan=3><b><u>ldc-dialog<u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Dialog</b> project is .
+   The <b>LDC Dialog</b> project provides several methods of displaying dialog boxes from shell scripts.
   </td>
  </tr>
  <tr>
@@ -347,35 +425,39 @@ ____
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/dialog.html">dialog</a>&nbsp;</td>
-  <td>Extends the <b>ldc-base:dbase</b> to provide...&nbsp;</td>
+  <td>Extends <b>ldc-base:dbase</b> to provide a method of displaying several different types of dialog boxes from shell scripts.&nbsp;</td>
  </tr>
 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/kaptain.html">kaptain</a>&nbsp;</td>
-  <td>Extends the <b>ldc-stack:dqt4-x11</b> to provide...&nbsp;</td>
+  <td>Kaptain provides a simple and efficient tool for creating dialog-based interfaces for command line programs.&nbsp;</td>
  </tr>
 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/whiptail.html">whiptail</a>&nbsp;</td>
-  <td>Extends the <b>ldc-base:dbase</b> to provide...&nbsp;</td>
+  <td>Displays user-friendly dialog boxes from shell scripts.&nbsp;</td>
  </tr>
 
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/zenity.html">zenity</a>&nbsp;</td>
-  <td>Extends the <b>ldc-stack:dgtk3-x11</b> to provide...&nbsp;</td>
+  <td>Zenity displays GTK+ dialogs from shell scripts.&nbsp;</td>
  </tr>
 
  <tr>
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
-  <tr>
-  <td colspan=3><b>ck-library</b></td>
+
+ <tr>
+  <td colspan=3><b><u>ck-library</u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
@@ -396,10 +478,14 @@ ____
   <td>&nbsp;</td><td colspan=2><hr></td>
  </tr>
 
-  <tr>
-  <td colspan=3><b>ckaptain</b></td>
+
+ <tr>
+  <td colspan=3><b><u>ckaptain</u></b></td>
  </tr>
 
+ <tr>
+  <td colspan=3>&nbsp;</td>
+ </tr>
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
@@ -422,24 +508,78 @@ ____
 
 <hr>
 
+
+
+
+
 <b>version 0.1.0-b1</b>  
 
 <ul>  
 features consolidation of the framework projects under a single framework project.  
 </ul>  
 
-Sketchy documentation is available in the __b1__ release.  However, the original documentation is still available in the original framework project... this will be incorporated into the __b2__ release.  
-
-____  
+Sketchy documentation is available in the <b>b1</b> release.  However, the original documentation is still available in the original framework project... this will be incorporated into the <b>b2</b> release.  
+<br>
+<hr>  
 
 <table>
  <thead>
   <tr><th>NOTE</th></tr>
  </thead>
  <tbody>
-  <tr><td>The <b>ewsdocker/ldc-framework/ldc-core</b> documentation has moved to the <a href="https://github.com/ewsdocker/ldc-framework/wiki/ldc-core">LDC Framework Wiki Core Project</a>.  The documentation on this page is no longer being maintained. </td>
+  <tr>
+   <td>The <b>ewsdocker/ldc-framework/ldc-core</b> documentation has moved to the <a href="https://github.com/ewsdocker/ldc-framework/wiki/ldc-core">LDC Framework Wiki Project</a>.  The documentation on this page is no longer being maintained. 
+   </td>
   </tr>
  </tbody>
 </table>  
 
-____  
+
+
+
+<hr>
+<ul>
+<dl>
+ <dt>ldc-core</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-base</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-stack</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-stack-dev</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-stack-apps</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-dialog</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-ckaptain</dt>
+  <dd>
+  </dd>
+
+and 2 "side" frames,
+
+ <dt>ldc-library</dt>
+  <dd>
+  </dd>
+
+ <dt>ldc-ck-library</dt>
+  <dd>
+  </dd>
+
+</dl>
+</ul>
+
+<b><u>Sub-projects</u></b>
+
