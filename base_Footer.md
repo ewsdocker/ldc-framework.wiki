@@ -1,1 +1,0 @@
-Copyright (c) 2019. EarthWalk Software. Last edited: 2019-12-12.

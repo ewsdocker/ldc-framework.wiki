@@ -1,8 +1,9 @@
 
-<b>Preliminary Documentation</b> - 2020-03-30.
+<b>Preliminary Documentation</b> - 2020-04-02.
 <hr>
 <b><u>ldc-framework: The LDC (Linux Docker Containers) Framework project.</u></b>
 <br>
+
 <br>
 <b><u>Overview</u></b>
 
@@ -12,25 +13,30 @@ to streamline <i>Docker</i> container development by providing:
 <ul>
 
  <li>a container structure which lends itself to replication within each created container, including those used as a base for a new container;</li>
-<br>
- <li>a directory structure allowing for utility libraries and scripts, a standard, expandable <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
- <br>
- <li><a href="http://kaptain.sourceforge.net/">Kaptain</a>, <b>Dialog</b>, <b>Zenity</b> and <b>Whiptail</b> to provide simple dialog boxes;</li>
-<br>
- <li><b>CKaptain</b> pop-up dialog boxes, based on <a href="http://kaptain.sourceforge.net/">Kaptain</a>, to provide 
 
-  <ul>
  <br>
+ 
+ <li>a directory structure allowing for utility libraries and scripts, a standard, expandable <i>Docker</i>-host interface, and a common internal structure for consistent, well-defined behavior of system daemons and developed applications;</li>
+ 
+ <br>
+ 
+ <li><a href="http://kaptain.sourceforge.net/">Kaptain</a>, <b>Dialog</b>, <b>Whiptail</b> and <b>Zenity</b> to provide simple dialog boxes;</li>
+ 
+<br>
+
+ <li><b>CKaptain</b> pop-up dialog boxes, based on <a href="http://kaptain.sourceforge.net/">Kaptain</a>, to provide 
+  <ul>
+   <br>
    <li>form-based user interfaces for scripts and console-based applications,</li>
    <br>
    <li>easily defined, form-based input of options for console-based applications;</li>
   </ul>
-
  </li>
-<br>
+
+ <br>
  <li>framework stacks for 
   <ul>
- <br>
+   <br>
    <li>single development languages (for example: <i>C</i>, <i>C++</i>, <i>Perl</i>, <i>PHP</i>, <i>Java</i>);</li>
    <br>
    <li>multiple development languages, (for example: <i>C++</i>, <i>GTK</i>, <i>Java</i>); and</li>
@@ -39,7 +45,7 @@ to streamline <i>Docker</i> container development by providing:
   </ul>
  </li>
 
-</ul>
+ </ul>
 
 <b><u>Framework</u></b>  
 
@@ -77,7 +83,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
  
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -105,7 +111,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -140,13 +146,13 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
 
  <tr valign="top">
   <td>&nbsp;</td>
-  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-surface.html">dx11-surface</a>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-base.html">dx11-base</a>&nbsp;</td>
   <td>Adds audio and basic multimedia functionality for console-based (mult-user) and gui-based (single user) levels of the framework.&nbsp;</td>
  </tr>
 
  <tr valign="top">
   <td>&nbsp;</td>
-  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-base.html">dx11-base</a>&nbsp;</td>
+  <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-surface.html">dx11-surface</a>&nbsp;</td>
   <td>Provides robust multimedia functionality, including a <i>Wayland</i> drawing surface, <i>Mesa</i> (OpenGL) and <i>X11</i> server/client library extensions for gui-based applications.&nbsp;</td>
  </tr>
 
@@ -157,7 +163,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -249,7 +255,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -289,7 +295,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -401,7 +407,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -447,7 +453,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
@@ -475,7 +481,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  </tr>
 
  <tr>
-  <td>&nbsp;</td><td colspan=2><hr></td>
+  <td colspan=3>&nbsp;</td>
  </tr>
 
 
