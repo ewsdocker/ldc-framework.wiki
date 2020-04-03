@@ -5,10 +5,9 @@
 <br>
 
 <br>
-<b><u>Overview</u></b>
+<u><font size="5" color="blue">Overview</font></u>
 
-The primary goal of the <b>LDC (Linux Docker Containers) Framework</b> project is
-to streamline <i>Docker</i> container development by providing:  
+The primary goal of the <b>LDC (Linux Docker Containers) Framework</b> project is to streamline <i>Docker</i> container development by providing:  
 
 <ul>
 
@@ -20,11 +19,11 @@ to streamline <i>Docker</i> container development by providing:
  
  <br>
  
- <li><a href="http://kaptain.sourceforge.net/">Kaptain</a>, <b>Dialog</b>, <b>Whiptail</b> and <b>Zenity</b> to provide simple dialog boxes;</li>
+ <li><i><a href="http://kaptain.sourceforge.net/">Kaptain</a></i>, <i>Dialog</i>, <i>Whiptail</i> and <i>Zenity</i> to provide simple dialog boxes;</li>
  
 <br>
 
- <li><b>CKaptain</b> pop-up dialog boxes, based on <a href="http://kaptain.sourceforge.net/">Kaptain</a>, to provide 
+ <li><i>CKaptain</i> pop-up dialog boxes, based on <i><a href="http://kaptain.sourceforge.net/">Kaptain</a></i>, to provide 
   <ul>
    <br>
    <li>form-based user interfaces for scripts and console-based applications,</li>
@@ -49,10 +48,15 @@ to streamline <i>Docker</i> container development by providing:
 
  </ul>
 
-<b><u>Framework</u></b>  
+<!-- --------------------------------- -->
+<!--          Framework                -->
+<!-- --------------------------------- -->
+
+<u><font size="5" color="blue">Framework</font></u>  
 
 The LDC Framework is constructed using multiple levels of <i>construction blocks</i>, or frames:
 
+<ul>
 <table>
  <tr>
   <td width=10px>&nbsp;</td>
@@ -60,8 +64,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--           ldc-core                -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-core</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/core/ldc-core.html">ldc-core</a></b></td>
  </tr>
 
  <tr>
@@ -71,7 +78,7 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Core</b> project is the foundational member of the LDC framework, providing the core frame required to construct applications and frames.
+   The <b>LDC Core</b> project is the foundational member of the LDC framework, providing the core frame required to construct new applications and frames.
   </td>
  </tr>
 
@@ -79,6 +86,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--             dcore                 -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/core/dcore.html">dcore</a>&nbsp;</td>
@@ -89,8 +100,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--          ldc-library              -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-library</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/library/ldc-library.html">ldc-library</a></b></td>
  </tr>
 
  <tr>
@@ -108,6 +122,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--            dlibrary               -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ldc-library/dlibrary.html">dlibrary</a>&nbsp;</td>
@@ -118,8 +136,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--           ldc-base                -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-base</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/base/ldc-base.html">ldc-base</a></b></td>
  </tr>
 
  <tr>
@@ -129,13 +150,17 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Base</b> project is the second layer in the framework, providing the base frames required to construct application and frames.
+   The <b>LDC Base</b> project is the second layer in the framework, providing the base frames required to construct additional applications and frames.
   </td>
  </tr>
- 
+
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--             dbase                 -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -147,6 +172,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--             dperl                 -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dperl.html">dperl</a>&nbsp;</td>
@@ -156,6 +185,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           dx11-base               -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -167,6 +200,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--          dx11-surface             -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/base/dx11-surface.html">dx11-surface</a>&nbsp;</td>
@@ -176,6 +213,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           dx11-dev                -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -187,8 +228,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--           ldc-stack               -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-stack</u></b></td>
+  <td colspan=3><b><b><a href="https://ewsdocker.github.io/ldc-framework/stack/ldc-stack.html">ldc-stack</a></b></td>
  </tr>
 
  <tr>
@@ -197,13 +241,17 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Stack</b> project provides additional pre-defined frames required to construct application and frames.
+   The <b>LDC Stack</b> project provides additional pre-defined frames required to construct new applications and frames.
   </td>
  </tr>
 
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--             dcc                   -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -215,6 +263,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--           dcc-x11                 -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dcc-x11.html">dcc-x11</a>&nbsp;</td>
@@ -225,6 +277,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--            dgtk2                  -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk2.html">dgtk2</a>&nbsp;</td>
@@ -234,6 +290,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--          dgtk2-x11                -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -245,6 +305,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--            dgtk3                  -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dgtk3.html">dgtk3</a>&nbsp;</td>
@@ -254,6 +318,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--          dgtk3-x11                -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -265,6 +333,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--          djre8-x11                -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/djre8-x11.html">djre8-x11</a>&nbsp;</td>
@@ -275,6 +347,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--           dqt4-x11                -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack/dqt4.html">dqt4</a>&nbsp;</td>
@@ -284,6 +360,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           dqt4-x11                -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -295,8 +375,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--        ldc-stack-dev              -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-stack-dev</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/stack-dev/ldc-stack-dev.html">ldc-stack-dev</a></b></td>
  </tr>
 
  <tr>
@@ -306,13 +389,17 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Stack-dev</b> project is .
+   The <b>LDC Stack-dev</b> project contains framework stacks designed for applications requiring development libraries.
   </td>
  </tr>
 
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           dcc-dev                 -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -324,6 +411,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--          dgtk3-dev                -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-dev/dgtk3-dev.html">dgtk3-dev</a>&nbsp;</td>
@@ -333,6 +424,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--          dqt4-dev                 -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -344,8 +439,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--        ldc-stack-apps             -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-stack-apps</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/stack-apps/ldc-stack-apps.html">ldc-stack-apps</a></b></td>
  </tr>
 
  <tr>
@@ -355,13 +453,17 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <tr valign="top">
   <td>&nbsp;</td>
   <td colspan=2>
-   The <b>LDC Stack-apps</b> project is .
+   The <b>LDC Stack-apps</b> project contains framework stacks designed for specific applications and are usually derived from more basic frames in <i>ldc-stack</i>, <i>ldc-stack-dev</i> and <i>ldc-stack-apps</i>.
   </td>
  </tr>
 
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--          dcpp-jdk13               -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -373,6 +475,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--          djdk13-gtk3              -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk13-gtk3.html">djdk13-gtk3</a>&nbsp;</td>
@@ -383,6 +489,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--         dfortran-gtk2             -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dfortran-gtk2.html">dfortran-gtk2</a>&nbsp;</td>
@@ -392,6 +502,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--         dfortran-jdk13            -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -403,6 +517,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--           djre8-gtk2              -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djre8-gtk2.html">djre8-gtk2</a>&nbsp;</td>
@@ -412,6 +530,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           djdk8-gtk2              -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -423,6 +545,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--           djdk13-gtk3             -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djdk13-gtk3.html">djdk13-gtk3</a>&nbsp;</td>
@@ -432,6 +558,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--         djdk13dev-gtk3            -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -443,6 +573,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--          djs13-jdk13              -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/djs13-jdk13.html">djs13-jdk13</a>&nbsp;</td>
@@ -453,6 +587,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--          dphp5.6-jdk13            -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dphp5.6-jdk13.html">dphp5.6-jdk13</a>&nbsp;</td>
@@ -463,6 +601,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
  
+ <!-- --------------------------------- -->
+ <!--          dqt4-jdk13dev            -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/stack-apps/dqt4-jdk13dev.html">dqt4-jdk13dev</a>&nbsp;</td>
@@ -473,8 +615,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--          ldc-dialog               -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ldc-dialog<u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/dialog/ldc-dialog.html">ldc-dialog</a></b></td>
  </tr>
 
  <tr>
@@ -492,6 +637,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--             dialog                -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/dialog.html">dialog</a>&nbsp;</td>
@@ -501,6 +650,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--            kaptain                -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -512,6 +665,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--            whiptail               -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/dialog/whiptail.html">whiptail</a>&nbsp;</td>
@@ -521,6 +678,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
  <tr>
   <td colspan=3>&nbsp;</td>
  </tr>
+
+ <!-- --------------------------------- -->
+ <!--           zenity                  -->
+ <!-- --------------------------------- -->
 
  <tr valign="top">
   <td>&nbsp;</td>
@@ -532,8 +693,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--        ldc-ck-library             -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ck-library</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/ck-library/ldc-ck-library.html">ck-library</a></b></td>
  </tr>
 
  <tr>
@@ -551,6 +715,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--           ck-library              -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ck-library/ck-library.html">ck-library</a>&nbsp;</td>
@@ -561,8 +729,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+<!-- --------------------------------- -->
+<!--          ldc-ckaptain             -->
+<!-- --------------------------------- -->
  <tr>
-  <td colspan=3><b><u>ckaptain</u></b></td>
+  <td colspan=3><b><a href="https://ewsdocker.github.io/ldc-framework/ckaptain/ldc-ck-ckaptain.html">ckaptain</a></b></td>
  </tr>
 
  <tr>
@@ -580,6 +751,10 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
   <td colspan=3>&nbsp;</td>
  </tr>
 
+ <!-- --------------------------------- -->
+ <!--            ckaptain               -->
+ <!-- --------------------------------- -->
+
  <tr valign="top">
   <td>&nbsp;</td>
   <td>&nbsp;<a href="https://ewsdocker.github.io/ldc-framework/ckaptain/ckaptain.html">ckaptain</a>&nbsp;</td>
@@ -589,13 +764,11 @@ The LDC Framework is constructed using multiple levels of <i>construction blocks
 </table>
 </ul>
 
+<!-- --------------------------------- -->
+
 <hr>
 
-
-
-
-
-<b>version 0.1.0-b1</b>  
+<u><font size="5" color="blue">Version 0.1.0-b1</font></u>  
 
 <ul>  
 features consolidation of the framework projects under a single framework project.  
@@ -607,7 +780,7 @@ Sketchy documentation is available in the <b>b1</b> release.  However, the origi
 
 <table>
  <thead>
-  <tr><th>NOTE</th></tr>
+  <tr><th><font size="4" color="red">NOTE</font></th></tr>
  </thead>
  <tbody>
   <tr>
@@ -616,53 +789,9 @@ Sketchy documentation is available in the <b>b1</b> release.  However, the origi
   </tr>
  </tbody>
 </table>  
-
-
-
-
-<hr>
-<ul>
-<dl>
- <dt>ldc-core</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-base</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-stack</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-stack-dev</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-stack-apps</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-dialog</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-ckaptain</dt>
-  <dd>
-  </dd>
-
-and 2 "side" frames,
-
- <dt>ldc-library</dt>
-  <dd>
-  </dd>
-
- <dt>ldc-ck-library</dt>
-  <dd>
-  </dd>
-
-</dl>
 </ul>
 
-<b><u>Sub-projects</u></b>
-
+<br>
+<hr>
+<br>
+<br>
