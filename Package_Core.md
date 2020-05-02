@@ -13,7 +13,8 @@ ____
 __[ldc-core:dcore](https://github.com/ewsdocker/ldc-framework/wiki/Core)__ extends the .  
 
 ____  
-<a name=packages></a><b><u>Core Packages</u></b>  
+<a name=packages></a><b><u>Core Packages</u>hi, michael... whay's up?
+</b>  
 
 <ul>
 <dl>
