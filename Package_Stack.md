@@ -55,19 +55,16 @@ ____
          cups-common<br />
          libcups2
         </dd>
-       <br />
        <dt>GNOME Accessibility</dt>
         <dd>
          libgail18<br />
          libgail-common
         </dd>
-       <br />
        <dt>GTK-2 libraries</dt>
         <dd>
          libgtk2.0-0<br />
          libgtk2.0-common
         </dd>
-       <br />
        <dt>Icon Themes</dt>
         <dd>
          adwaita-icon-theme<br />
@@ -75,19 +72,16 @@ ____
          gtk-update-icon-cache<br />
          hicolor-icon-theme
         </dd>
-       <br />
        <dt>Fonts/Font Themes</dt>
         <dd>
          libgraphite2-3<br />
          librsvg2-2<br />
          librsvg2-common
         </dd>
-       <br />
        <dt>Cairo 2D vector graphics library</dt>
         <dd>
          libcairo-gobject2
         </dd>
-       <br />
        <dt>Text layout</dt>
         <dd>
          libpango-1.0-0<br />
@@ -95,18 +89,15 @@ ____
          libpangoft2-1.0-0<br />
          libharfbuzz0b
         </dd>
-       <br />
        <dt>CSS</dt>
         <dd>
          libcroco3<br />
         </dd>
-       <br />
        <dt>HTTP Library in C</dt>
         <dd>
          libsoup-gnome2.4-1<br />
          libsoup2.4-1
         </dd>
-       <br />
        <dt>Web - REST service</dt>
         <dd>
          librest-0.7-0
@@ -126,7 +117,6 @@ ____
           libdbusmenu-gtk3-4<br />
           libdbusmenu-gtk4
          </dd>
-        <br />
         <dt>GTK-3 executable</dt>
          <dd>
           libgtk-3-0<br />
@@ -146,7 +136,6 @@ ____
      <dd>
       java-common
      </dd>
-    <br />
     <dt><u>ldc-stack:jre8</u></dt>  
      <dd>
       ca-certificates-java<br />
@@ -155,7 +144,6 @@ ____
       openjdk-8-jre<br />
       openjdk-8-jre-headless
      </dd>
-    <br />
     <dt><u>ldc-stack:jre13</u></dt>  
      <dd>
       Download and install JRE package from<br />
