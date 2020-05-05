@@ -32,7 +32,7 @@ ____
     libgcc-6-dev<br />
     libitm1<br />
     libstdc++-6-dev<br />
-    linux-libc-dev<br />
+    linux-libc-dev
   </dd>
  <hr />
  <dt>ldc-stack:gtk</dt>
@@ -47,25 +47,25 @@ ____
          libatspi2.0-0<br />
          libatk1.0-0<br />
          libatk1.0-data<br />
-         libatk-bridge2.0-0<br />
+         libatk-bridge2.0-0
         </dd>
        <br />
        <dt>Cups Printing System</dt>
         <dd>
          cups-common<br />
-         libcups2<br />
+         libcups2
         </dd>
        <br />
        <dt>GNOME Accessibility</dt>
         <dd>
          libgail18<br />
-         libgail-common<br />
+         libgail-common
         </dd>
        <br />
        <dt>GTK-2 libraries</dt>
         <dd>
          libgtk2.0-0<br />
-         libgtk2.0-common<br />
+         libgtk2.0-common
         </dd>
        <br />
        <dt>Icon Themes</dt>
@@ -73,19 +73,19 @@ ____
          adwaita-icon-theme<br />
          gnome-icon-theme<br />
          gtk-update-icon-cache<br />
-         hicolor-icon-theme<br />
+         hicolor-icon-theme
         </dd>
        <br />
        <dt>Fonts/Font Themes</dt>
         <dd>
          libgraphite2-3<br />
          librsvg2-2<br />
-         librsvg2-common<br />
+         librsvg2-common
         </dd>
        <br />
        <dt>Cairo 2D vector graphics library</dt>
         <dd>
-         libcairo-gobject2<br />
+         libcairo-gobject2
         </dd>
        <br />
        <dt>Text layout</dt>
@@ -93,7 +93,7 @@ ____
          libpango-1.0-0<br />
          libpangocairo-1.0-0<br />
          libpangoft2-1.0-0<br />
-         libharfbuzz0b<br />
+         libharfbuzz0b
         </dd>
        <br />
        <dt>CSS</dt>
@@ -104,18 +104,18 @@ ____
        <dt>HTTP Library in C</dt>
         <dd>
          libsoup-gnome2.4-1<br />
-         libsoup2.4-1<br />
+         libsoup2.4-1
         </dd>
        <br />
        <dt>Web - REST service</dt>
         <dd>
-         librest-0.7-0<br />
+         librest-0.7-0
         </dd>
       </dl>
      <hr />
      <dt><u>ldc-stack:gtk2</u></dt>  
       <dd>
-       libgtk2.0-bin<br />
+       libgtk2.0-bin
       </dd>
      <hr />
      <dt><u>ldc-stack:gtk3</u></dt>  
@@ -124,7 +124,7 @@ ____
         <dt>GTK-3/4 dbus menu library</dt>
          <dd>
           libdbusmenu-gtk3-4<br />
-          libdbusmenu-gtk4<br />
+          libdbusmenu-gtk4
          </dd>
         <br />
         <dt>GTK-3 executable</dt>
@@ -132,7 +132,7 @@ ____
           libgtk-3-0<br />
           libgtk-3-bin<br />
           libgtk-3-common<br />
-          libgtkextra-3.0<br />
+          libgtkextra-3.0
          </dd>
        </dl>
       </dd>
@@ -144,7 +144,7 @@ ____
    <dl>
     <dt><u>JRE Common Packages</u></dt>
      <dd>
-      java-common<br />
+      java-common
      </dd>
     <br />
     <dt><u>ldc-stack:jre8</u></dt>  
@@ -153,13 +153,13 @@ ____
       libgtk-3-0<br />
       libgtk-3-common<br />
       openjdk-8-jre<br />
-      openjdk-8-jre-headless<br />
+      openjdk-8-jre-headless
      </dd>
     <br />
     <dt><u>ldc-stack:jre13</u></dt>  
      <dd>
       Download and install JRE package from<br />
-      &nbsp;&nbsp;https://download.java.net/java/GA/jdk13.0.1/cec27d702aa74d5a8630c65ae61e4305/9/GPL/openjdk-13.0.1_linux-x64_bin.tar.gz<br />
+      &nbsp;&nbsp;https://download.java.net/java/GA/jdk13.0.1/cec27d702aa74d5a8630c65ae61e4305/9/GPL/openjdk-13.0.1_linux-x64_bin.tar.gz
      </dd>
    </dl>
   </dd>
@@ -176,7 +176,7 @@ ____
    libqtcore4<br/>
    libqtdbus4<br/>
    libqtgui4<br/>
-   qtcore4-l10n<br/>
+   qtcore4-l10n
   </dd>
 
 </dl>
