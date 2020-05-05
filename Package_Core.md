@@ -1,5 +1,5 @@
 
-__Preliminary Documentation__ - 2019-12-12
+__Preliminary Documentation__ - 2020-05-02
 ____  
 __ldc-core: The LDC Core Framework project.__  
 ____  
@@ -13,8 +13,7 @@ ____
 __[ldc-core:dcore](https://github.com/ewsdocker/ldc-framework/wiki/Core)__ extends the .  
 
 ____  
-<a name=packages></a><b><u>Core Packages</u>hi, michael... whay's up?
-</b>  
+<a name=packages></a><b><u>Core Packages</u></b>  
 
 <ul>
 <dl>
