@@ -49,7 +49,6 @@ ____
          libatk1.0-data<br />
          libatk-bridge2.0-0
         </dd>
-       <br />
        <dt>Cups Printing System</dt>
         <dd>
          cups-common<br />
