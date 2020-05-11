@@ -1,7 +1,7 @@
 
 __Preliminary Documentation__ - 2020-05-05
 ____  
-__ldc-stack: The LDC Stack-Dev Framework project.__  
+__ldc-stack-dev: The LDC Stack-Dev Framework project.__  
 ____  
 
 [Overview](https://github.com/ewsdocker/ldc-framework/wiki/Package_StackDev#overview)  
@@ -17,7 +17,7 @@ ____
 
 <ul>
 <dl>
- <dt>ldc-stack-dev:dcc-dev</dt>
+ <dt><u>ldc-stack-dev:dcc-dev</u></dt>
   <dd>
     fakeroot<br />
     g++<br />
@@ -35,7 +35,7 @@ ____
     linux-libc-dev
   </dd>
  <hr />
- <dt>ldc-stack-dev:gtk</dt>
+ <dt><u>ldc-stack-dev:gtk3-dev</u></dt>
   <dd>
    <dl>
     <dt>ATK Accessibility Toolkit</dt>
@@ -113,7 +113,7 @@ ____
    </dl>
   </dd>
  <hr />
- <dt>ldc-stack-dev:qt4</dt>
+ <dt><u>ldc-stack-dev:qt4-dev</u></dt>
   <dd>
     libmng1<br />
     libpipeline1<br />
@@ -155,4 +155,6 @@ ____
 </dl>
 
 </ul>
+<br />
+<br />
 
