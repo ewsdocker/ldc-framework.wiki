@@ -1,10 +1,10 @@
 
-__Preliminary Documentation__ - 2019-12-12
+__Preliminary Documentation__ - 2020-06-14
 ____  
-__ldc-base: The LDC Base Framework project.__  
+__ldc-base:dbase packages__  
 ____  
 
-[Overview](https://github.com/ewsdocker/ldc-framework/wiki/Package_Base#overview)  
+[Overview](https://github.com/ewsdocker/ldc-framework/wiki/Packageldc-base-package#overview)  
 [Packages](https://github.com/ewsdocker/ldc-framework/wiki/Package_Base#packages)  
 
 ____  

@@ -1,7 +1,62 @@
-__Preliminary Documentation__ - 2019-12-12
+__Preliminary Documentation__ - 2020-06-14
 ____  
-__ldc-base: The LDC (Linux Docker Container) Base Framework project.__  
+__ldc-base:dbase__  
 ____  
+
+<a name="getting"></a><b>Getting the ldc-base:dbase image</b>
+<hr />
+
+<ul>
+<a name="docker"></a><b>Downloading the Docker image></b>
+
+A pre-built image of ldc-base:dbase is available from the Docker repository with the following command:
+
+    docker pull ewsdocker/ldc-base:dbase-0.1.0-b2  
+
+<hr />
+
+<a name="build"></a><b>Building ldc-base:dbase</b>
+
+The following script will build the <b>ldc-base:dbase</b> from the <b>ldc-framework:base</b> source on the local host.
+
+ <dl>
+  <dt>ldc-base:dbase-0.1.0-b2</dt>
+  <dd>
+
+    docker build \  
+      --build-arg DNAME="BASE" \
+      \
+      --build-arg GOSU_REL="1.12" \
+      --build-arg GOSU_VER="gosu-amd64" \
+      --build-arg GOSU_HOST=http://alpine-nginx-pkgcache \
+      \
+      --build-arg BUILD_DAEMON="1" \
+      --build-arg BUILD_TEMPLATE="daemon" \
+      \
+      --build-arg BUILD_NAME="ldc-base" \
+      --build-arg BUILD_VERSION="dbase" \
+      --build-arg BUILD_VERS_EXT="-0.1.0" \
+      --build-arg BUILD_EXT_MOD="-b2" \
+      \
+      --build-arg FROM_REPO="ewsdocker" \
+      --build-arg FROM_PARENT="ldc-core" \
+      --build-arg FROM_VERS="dcore" \
+      --build-arg FROM_EXT="-0.1.0" \
+      --build-arg FROM_EXT_MOD="-b2" \
+      \
+      --build-arg LIB_VERSION="0.1.6" \
+      --build-arg LIB_VERS_MOD="-b2" \
+      --build-arg LIB_INSTALL="1" \
+      \
+      --build-arg LIB_HOST=http://alpine-nginx-pkgcache \
+      --network=pkgnet \
+      \
+      --file Dockerfile \
+      -t ewsdocker/ldc-base:dbase-0.1.0-b2  .
+
+  </dd>
+ </dl>  
+ </ul>
 
 <a name="install"></a><b>Installing ldc-base:dbase</b>
 
@@ -10,7 +65,7 @@ The following scripts will download the selected <b>ldc-base:dbase</b> image, cr
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ldc-base:dbase-0.1.0-b1</dt>
+ <dt>ldc-base:dbase-0.1.0-b2</dt>
  <dd>
   
     docker run \  
@@ -27,26 +82,26 @@ The <i>default</i> values will install all directories and contents in the <b>do
       -v ${HOME}/.config/docker/ldc-base-dbase-0.1.0:/root \  
       -v ${HOME}/.config/docker/ldc-base-dbase-0.1.0/workspace:/workspace \  
       \  
-      --name=ldc-base-dbase-0.1.0-b1 \  
-    ewsdocker/ldc-base:dbase-0.1.0-b1  
+      --name=ldc-base-dbase-0.1.0-b2 \  
+    ewsdocker/ldc-base:dbase-0.1.0-b2  
 
-    docker stop ldc-base-dbase-0.1.0-b1  
+    docker stop ldc-base-dbase-0.1.0-b2  
 
  <dl>
   <dt><a name="tests"></a>Simple tests</dt>
   <dd>
    <ol>
-    <li>Copy the docker command above (<a href=#install>Installing ldc-base:dbase</a>) and paste it into a docker host command line to create a temporary docker container named <i>ldc-base-dbase-0.1.0-b1</i>.</li>  
+    <li>Copy the docker command above (<a href=#install>Installing ldc-base:dbase</a>) and paste it into a docker host command line to create a temporary docker container named <i>ldc-base-dbase-0.1.0-b2</i>.</li>  
     <li>At the host command line, enter the following command to connect to the running daemon and run the internal <i>bash</i> command:
 
-    docker exec -it ldc-base-dbase-0.1.0-b1 bash
+    docker exec -it ldc-base-dbase-0.1.0-b2 bash
 
   </li>
   <li>From the container console, enter the <b>exit</b> command to exit the container shell  
   </li>  
   <li>Stop (and remove) the daemon:  
 
-    docker stop ldc-base-dbase-0.1.0-b1  
+    docker stop ldc-base-dbase-0.1.0-b2  
 
   </li>
   </dd>  
